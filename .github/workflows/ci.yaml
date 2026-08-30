@@ -11,8 +11,8 @@ jobs:
     strategy:
       matrix:
         python:
-          - "3.11"
-          - "3.12"
+          - "3.13"
+          - "3.14"
     uses: mareuter/shared-workflows/.github/workflows/uv-python-ci.yaml@000c2e87f2db458d85ac65dd58451af4989c19dd # main
     with:
       python-version: ${{ matrix.python }}
